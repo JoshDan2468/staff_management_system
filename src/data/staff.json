@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Johnson Insureongo",
+    "email": "johnson748@gmail.com",
+    "role": "Systems Engineer",
+    "department": "IT",
+    "phone": "+234 803 636 3635",
+    "status": "active",
+    "joinedAt": "2022-03-14"
+  },
+  {
+    "id": 2,
+    "name": "Ifeoluwa Samuel",
+    "email": "ifesam70@gmail.com",
+    "role": "HR Coordinator",
+    "department": "HR",
+    "phone": "+234 816 745 3647",
+    "status": "inactive",
+    "joinedAt": "2021-08-22"
+  },
+  {
+    "id": 3,
+    "name": "Joshua Dan",
+    "email": "Joshdan20@gmail.com",
+    "role": "Product Manager",
+    "department": "Product Manager",
+    "phone": "+234 7076 485 8737",
+    "status": "active",
+    "joinedAt": "2024-05-02"
+  },
+  {
+    "id": 4,
+    "name": "Emeka Igwe",
+    "email": "Emmeks10@gmail.com",
+    "role": "Marketing Specialist",
+    "department": "Marketing",
+    "phone": "+234 9182 338 3838",
+    "status": "active",
+    "joinedAt": "2023-11-17"
+  },
+  {
+    "id": 5,
+    "name": "Emmanuel John",
+    "email": "Emma155@gmail.com",
+    "role": "Media Producer",
+    "department": "Media",
+    "phone": "+234 813 546 8333",
+    "status": "active",
+    "joinedAt": "2023-11-17"
+  }
+]
